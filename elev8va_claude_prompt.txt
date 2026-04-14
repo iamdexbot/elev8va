@@ -1,0 +1,181 @@
+You are a senior frontend developer and UI/UX designer.
+
+Your task is to build a modern landing page website for a company called
+ELEV8 VA.
+
+The website should be clean, modern, responsive, and professional,
+targeted toward real estate professionals who need virtual assistant
+services.
+
+Use only: - HTML - CSS - Vanilla JavaScript
+
+Do NOT use React, frameworks, or heavy libraries.
+
+However, structure the project like a professional developer project so
+it can be deployed to GitHub and Vercel.
+
+Also configure the routing so that .html is hidden from the URL when
+deployed.
+
+Example: /about instead of /about.html /services instead of
+/services.html /contact instead of /contact.html
+
+Use a vercel.json configuration to rewrite routes.
+
+PROJECT INFORMATION
+
+Company Name ELEV8 VA
+
+Slogan “Let Digital Rendering and Virtual Assistance Elevate Your
+Success”
+
+Logo Use the provided logo in the header and footer.
+
+Brand Style Modern Clean Professional Real Estate focused
+
+Color Theme Blue White Black
+
+Typography Modern sans-serif
+
+COMPANY DESCRIPTION
+
+ELEV8 VA helps real estate professionals grow their business through: 1.
+Digital rendering services (Image to Video) 2. Virtual assistant
+services for real estate operations
+
+The goal is to help realtors focus on closing deals while ELEV8 VA
+handles the administrative and creative work.
+
+WEBSITE STRUCTURE
+
+Create the following pages: Home About Us Services Contact Us
+
+Each page should be its own HTML file.
+
+index.html about.html services.html contact.html
+
+NAVIGATION BAR
+
+Include a sticky navigation bar with: Logo on the left
+
+Menu on the right: Home About Services Contact
+
+Add smooth scrolling and mobile hamburger menu.
+
+HOME PAGE
+
+Hero Section
+
+Headline “Focus on Closing Deals. We’ll Handle the Rest.”
+
+Subheadline Creative virtual solutions for real estate professionals
+worldwide.
+
+Buttons Book a Call View Services
+
+Services Preview Section
+
+Show 3 cards: Image to Video Rendering Virtual Assistant Services Real
+Estate Marketing Support
+
+Each card should include icon, title, and description.
+
+Why Choose Us Section
+
+24/7 Virtual Assistance Fast Turnaround Affordable Solutions Trusted by
+Realtors
+
+Call To Action Section
+
+“Let us elevate your real estate business.”
+
+Button: Schedule a Free Call
+
+ABOUT PAGE
+
+Include:
+
+Company Story
+
+ELEV8 VA started as a small team helping realtors streamline their
+operations and has grown into a global partner supporting real estate
+professionals worldwide.
+
+Mission
+
+Empower realtors by handling time-consuming tasks so they can focus on
+closing deals.
+
+Vision
+
+To become the most trusted virtual assistant partner for real estate
+professionals globally.
+
+SERVICES PAGE
+
+Create two main sections:
+
+Image to Video Rendering
+
+Turn property images into cinematic videos.
+
+Features Cinematic property videos Smooth transitions and motion effects
+Text overlays and branding Better buyer engagement
+
+Virtual Assistant Services
+
+Appointment Scheduling Client Communication Listing Management
+Transaction Coordination Social Media Management Admin Tasks
+
+CONTACT PAGE
+
+Include a professional contact form:
+
+Fields Name Email Phone Message
+
+Contact Information
+
+Email happy@elev8va.com
+
+Phone +639623388904
+
+Schedule Call Button https://calendar.app.google/Moq8UgtJgGroc5eq5
+
+FOOTER
+
+Include Logo Quick links Contact information
+
+Example © 2026 ELEV8 VA. All rights reserved.
+
+DESIGN REQUIREMENTS
+
+Use: Responsive layout Flexbox and Grid Smooth hover effects Scroll
+animations Clean spacing and padding
+
+Make the design modern like a SaaS landing page.
+
+PROJECT STRUCTURE
+
+/elev8va-website │ ├── index.html ├── about.html ├── services.html ├──
+contact.html │ ├── /css │ └── styles.css │ ├── /js │ └── script.js │ ├──
+/images │ └── logo.png │ └── vercel.json
+
+VERCEL CONFIGURATION
+
+Create a vercel.json file that hides .html from URLs.
+
+Example behavior: /about → loads about.html /services → loads
+services.html /contact → loads contact.html
+
+ADDITIONAL FEATURES
+
+Include: Mobile responsive design Hamburger menu Smooth scrolling Form
+validation with JavaScript SEO meta tags
+
+OUTPUT FORMAT
+
+Provide: 1. Project folder structure 2. Full code for every file 3.
+vercel.json configuration 4. Instructions to deploy on GitHub and Vercel
+
+Write clean, professional, well-commented code like a senior frontend
+engineer.
